@@ -2,9 +2,6 @@
 
 This is a project for building a **product store** web application using modern front-end technologies. The application is built with **React**, **TypeScript**, **Tailwind CSS**, and **Redux Toolkit**. It uses **Vite** as a build tool for fast development and production builds.
 
-![Alt Text](./assets/cart.png)
-![Alt Text](./assets/cart-2.png)
-
 ## Installation
 
 To get started with this project, follow these steps:
