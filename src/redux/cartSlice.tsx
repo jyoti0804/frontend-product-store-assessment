@@ -52,8 +52,14 @@ const cartSlice = createSlice({
     clearCart(state) {
       state.data = [];
     },
+     updateItemQuantity(state, action: PayloadAction<{ itemId: number; quantity: number }>) {
+      const item = state.data.find((product) => product.id === action.payload.itemId);
+      if (item) {
+        item.quantity = action.payload.quantity;
+      }
+    },
   },
 });
 
-export const { fetchStart, fetchSuccess, fetchFailure, addToCart, removeFromCart, clearCart } = cartSlice.actions;
+export const { fetchStart, fetchSuccess, fetchFailure, addToCart, removeFromCart, clearCart, updateItemQuantity } = cartSlice.actions;
 export default cartSlice.reducer;

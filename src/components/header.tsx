@@ -50,7 +50,7 @@ export const Header: React.FC<HeaderProps> = ({
             <SelectContent>
               {categories.map((cat) => (
                 <SelectItem key={cat} value={cat}>
-                  {cat === "all" ? "All Categories" : cat}
+                  {cat === "All" ? "All Categories" : cat}
                 </SelectItem>
               ))}
             </SelectContent>

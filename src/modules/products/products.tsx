@@ -85,10 +85,10 @@ const Cards: React.FC<CardsProps> = ({ selectedCategory, searchTerm }) => {
   };
 
   // Filter by category
-  let filteredData =
-    selectedCategory === "all"
-      ? data
-      : data?.filter((item) => item.category === selectedCategory);
+  let filteredData = selectedCategory === "All"
+  ? data
+  : data?.filter((item) => item.category.toLowerCase() === selectedCategory.toLowerCase());
+
 
   // Filter by search term
   if (searchTerm) {

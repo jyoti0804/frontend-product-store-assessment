@@ -9,10 +9,10 @@ import { AppRoutes } from './routes';
 const queryClient = new QueryClient();
 
 function App() {
-  const [selectedCategory, setSelectedCategory] = useState<string>("all");
+  const [selectedCategory, setSelectedCategory] = useState<string>("All");
   const [searchTerm, setSearchTerm] = useState<string>("");
 
-  const categories = ["all", "men's clothing", "jewelery", "electronics", "women's clothing"];
+  const categories = ["All", "Men's clothing", "Jewelery", "Electronics", "Women's clothing"];
 
   return (
     <Provider store={store}>
