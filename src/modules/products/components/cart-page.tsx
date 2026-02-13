@@ -45,8 +45,7 @@ export const CartPage: React.FC = () => {
 
   // Calculate total price of all cart items
   const total = cartItems.reduce(
-    (acc, item) =>
-      acc + (Number(item.price) || 0) * (Number(item.quantity) || 1),
+    (acc, item) => acc + (Number(item.price) || 0) * (Number(item.quantity) || 1),
     0
   );
 
@@ -86,7 +85,7 @@ export const CartPage: React.FC = () => {
         </div>
       )}
 
-      <div className="flex flex-col md:flex-row gap-8">
+      <div className="flex flex-col gap-8 md:flex-row">
         {/* Cart Items Section */}
         <div className="flex-1">
           <ul className="space-y-6">
@@ -107,8 +106,7 @@ export const CartPage: React.FC = () => {
                     <div className="flex-1">
                       <h2 className="font-medium text-lg">{item.title}</h2>
                       <p className="text-sm text-gray-500">
-                        Quantity:{" "}
-                        {item.quantity !== undefined ? item.quantity : "N/A"}
+                        Quantity: {item.quantity !== undefined ? item.quantity : "N/A"}
                       </p>
                       <p className="text-sm text-gray-700">
                         ${(Number(item.price) || 0).toFixed(2)}
@@ -131,7 +129,7 @@ export const CartPage: React.FC = () => {
         </div>
 
         {/* Order Summary Section */}
-        <div className="w-96 bg-gray-50 p-6 rounded-lg border shadow-lg">
+        <div className="w-full md:w-96 bg-gray-50 p-6 rounded-lg border shadow-lg">
           <h2 className="text-xl font-semibold mb-4">Order Summary</h2>
           <div className="space-y-4">
             <div className="flex justify-between text-lg">
